@@ -1,10 +1,9 @@
-# Beinvenid@ a Bedu 
+# Beinvenid@s 👋
 
-## Está es tu sesión 01
+# Objetivo
 
+Ser capaz de gestionar recursos de la organización para cumplir los objetivos y políticas de seguridad, crear estrategias para mejorar la seguridad de proyectos y activos de TI; definir, implementar y supervisar políticas y procedimientos de seguridad, coordinar auditorias, investigación forense y medidas de mitigación de riesgos y amenazas. 
 
-### Estos son tus temas de la sesión 01
+## Agenda
 
-
-1. Introducción a los controles de desarrollo de sistemas
-
+* [Introducción a los controles de desarrollo de sistemas]()
