@@ -1,4 +1,5 @@
 I. Lenguajes de programación
+
  * Programación orientada a objetos
  * Mensaje
  * Método
@@ -9,8 +10,11 @@ I. Lenguajes de programación
  * Delegación
  * Polimorfismo
  * Cohesión
+
 II. Aseguramiento
+
 III: Evitando y mitigando fallas del sistema.
+
  * Validación de entradas
  * Administración de autenticación y sesiones.
  * Manejo de errores
